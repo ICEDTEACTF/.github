@@ -5,4 +5,5 @@
 （題外話，隊長雖然叫鯨魚，但實際上是鯊魚，送出前記得刪掉）
 
 Web: https://ic3dt3a.org/
+
 Mail: CTF@ic3dt3a.org
